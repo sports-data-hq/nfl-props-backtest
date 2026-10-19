@@ -1,0 +1,6 @@
+market,players,games,overs,over_rate,over_rate_95ci,avg_line,avg_actual,median_actual,roi_always_over,roi_always_under
+Anytime TD,90,1484,536,0.361,0.337-0.386,,0.5,0.0,-0.041,
+Receptions,60,969,479,0.494,0.463-0.526,4.4,4.5,4.0,-0.064,-0.057
+Receiving yards,60,950,474,0.499,0.467-0.531,49.1,54.5,46.0,-0.066,-0.054
+Rushing yards,30,504,250,0.496,0.453-0.540,58.9,65.1,58.5,-0.072,-0.05
+Passing yards,30,446,233,0.522,0.476-0.568,227.6,230.7,234.5,-0.021,-0.102

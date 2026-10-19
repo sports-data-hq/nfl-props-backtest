@@ -1,0 +1,4 @@
+move,bets,overs,over_rate,over_rate_95ci
+line down,362,172,0.475,0.424-0.527
+line up,442,238,0.538,0.492-0.584
+no move,2065,1026,0.497,0.475-0.518
