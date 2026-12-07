@@ -3,7 +3,7 @@
 How did NFL player props do against what actually happened in the 2025 season? This repo pulls each player's closing line, price and stat line game by game from [EndzoneAPI](https://endzoneapi.com), then asks four questions:
 
 1. Are the closing prices calibrated: does a 55% over actually hit 55% of the time?
-2. How often does each market go over, and what does betting every over or every under cost?
+2. How often does each market go over, and how has every over line and every under line resolved against the result?
 3. When the line moves between open and close, does the result follow the move?
 4. On anytime touchdown props, do favourites and longshots score as often as their price says?
 
@@ -24,7 +24,7 @@ The run below covers 4,353 player-games, 126 players (the season's leaders at ea
 | 50% to 55% | 1,202 | 51.1% | 51.1% |
 | 55% to 60% | 192 | 56.8% | 58.3% |
 
-**Overs and unders split about evenly, so blind betting paid the margin.**
+**Overs and unders split about evenly, so every over line and every under line resolved close to even against the result.**
 
 | Market | Games | Over rate (95% CI) | Avg line | Avg actual | Median actual | Always over | Always under |
 |---|---:|---:|---:|---:|---:|---:|---:|
